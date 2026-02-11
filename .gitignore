@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.log
+
+# Downloads temporários
+downloads_yt/
+
+# Artefatos gerados/local
+build/
+dist/
+static/
+*.exe
+
+# Ambiente
+.env
+venv/
+.venv/
